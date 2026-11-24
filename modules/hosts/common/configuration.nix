@@ -117,6 +117,8 @@
         uv
         unzip
         nodejs
+        podman-compose
+        geteduroam-cli
       ];
 
       programs = {
