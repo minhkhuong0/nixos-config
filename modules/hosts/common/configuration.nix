@@ -119,6 +119,7 @@
         nodejs
         podman-compose
         geteduroam-cli
+        jq
       ];
 
       programs = {
