@@ -102,7 +102,7 @@
         nmap
         awscli2
         ssm-session-manager-plugin
-        legcord
+        discord
         hugo
         thunderbird
         sops
