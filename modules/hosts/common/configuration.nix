@@ -128,6 +128,10 @@
 
         fish = {
           enable = true;
+          shellAbbrs = {
+            gco = "git checkout";
+            k = "kubectl";
+          };
         };
 
       };
