@@ -109,6 +109,7 @@
         age
         firefox
         forgejo-cli
+        glab
         qgis
         go
         gnumake
