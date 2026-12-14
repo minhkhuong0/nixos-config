@@ -139,17 +139,6 @@
 
       services = {
         gnome.gcr-ssh-agent.enable = false;
-
-        displayManager.noctalia-greeter = {
-          enable = false;
-          settings = {
-            cursor.size = 24;
-            keyboard = {
-              layout = "de";
-              variant = "us";
-            };
-          };
-        };
       };
 
       virtualisation.podman = {

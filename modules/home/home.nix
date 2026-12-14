@@ -23,7 +23,6 @@
           self.homeModules.niri
           self.homeModules.foot
         ];
-        programs.obsidian.enable = true;
 
         xdg.mimeApps = {
           enable = true;
