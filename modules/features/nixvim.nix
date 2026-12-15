@@ -68,6 +68,11 @@
           pattern = [ "go" "make" ];
           command = "setlocal tabstop=4 noexpandtab";
         }
+        {
+          event = "FileType";
+          pattern = [ "kotlin" ];
+          command = "setlocal tabstop=4";
+        }
       ];
 
       globals.mapleader = " ";
@@ -143,6 +148,7 @@
         };
         eslint.enable = true;
         tailwindcss.enable = true;
+        kotlin_language_server.enable = true;
       };
 
     };
