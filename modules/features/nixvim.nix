@@ -60,7 +60,7 @@
         shiftwidth = 0;
         undofile = true;
         foldlevelstart = 99;
-        sidecolumn = false;
+        signcolumn = "number";
       };
 
       autoCmd = [

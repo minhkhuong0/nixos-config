@@ -183,7 +183,7 @@ output "LG Electronics LG ULTRAGEAR 401NTTQ9L889" {
 };
 
 layout {
-	gaps 4
+  gaps 4
 }
 gestures {
   hot-corners {
